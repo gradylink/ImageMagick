@@ -327,6 +327,8 @@ MAGICKCORE_CODER_SRCS = \
 	coders/sun.h \
 	coders/svg.c \
 	coders/svg.h \
+	coders/swzl2.c \
+	coders/swzl2.h \
 	coders/tga.c \
 	coders/tga.h \
 	coders/thumbnail.c \
@@ -520,6 +522,7 @@ CODERS_NOINST_HDRS = \
 	coders/strimg.h \
 	coders/sun.h \
 	coders/svg.h \
+	coders/swzl2.h \
 	coders/tga.h \
 	coders/thumbnail.h \
 	coders/tiff.h \
@@ -650,6 +653,7 @@ coders_LTLIBRARIES = \
 	coders/strimg.la \
 	coders/sun.la \
 	coders/svg.la \
+	coders/swzl2.la \
 	coders/tga.la \
 	coders/thumbnail.la \
 	coders/tile.la \
@@ -1362,6 +1366,12 @@ coders_svg_la_SOURCES      = coders/svg.c
 coders_svg_la_CPPFLAGS     = $(MAGICK_CODER_CPPFLAGS) $(RSVG_CFLAGS) $(CAIRO_SVG_CFLAGS)
 coders_svg_la_LDFLAGS      = $(MODULECOMMONFLAGS)
 coders_svg_la_LIBADD       = $(MAGICKCORE_LIBS) $(AUTOTRACE_LIBS) $(RSVG_LIBS) $(XML_LIBS) $(LZMA_LIBS) $(ZLIB_LIBS) $(MATH_LIBS)
+
+# SWZL2 coder module
+coders_swzl2_la_SOURCES    = coders/swzl2.c
+coders_swzl2_la_CPPFLAGS     = $(MAGICK_CODER_CPPFLAGS)
+coders_swzl2_la_LDFLAGS      = $(MODULECOMMONFLAGS)
+coders_swzl2_la_LIBADD       = $(MAGICKCORE_LIBS)
 
 # TGA coder module
 coders_tga_la_SOURCES      = coders/tga.c

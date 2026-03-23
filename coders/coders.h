@@ -158,6 +158,7 @@
 #include "coders/strimg.h"
 #include "coders/sun.h"
 #include "coders/svg.h"
+#include "coders/swzl2.h"
 #include "coders/tga.h"
 #include "coders/thumbnail.h"
 #if defined(MAGICKCORE_TIFF_DELEGATE)
